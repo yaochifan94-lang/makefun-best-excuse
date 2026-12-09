@@ -43,3 +43,40 @@ Judged on (in order): (1) on-subject — an excuse for a missed deadline;
 
 Candidate 1 goes in `main.py`: the most sayable voice, the sharpest
 understated turn, zero wasted words, and it survives being read cold.
+
+## Round 2
+
+A second drafting pass, aiming specifically at the winner's structure:
+a small chain of events that ends somewhere worse than it started.
+
+1. "Sorry — I sent it on time, just to the version of you that still worked here in March."
+   The strongest challenger. One clean pivot, very sayable, and "the version
+   of you" is a genuinely funny phrase. But it is a single joke rather than
+   an escalation, and "version of you" takes a half-beat to parse — the
+   winner's three beats each land instantly.
+
+2. "I had it in before the deadline, technically; then my boss read the first line and asked me to make it 'less honest.'"
+   "Less honest" is a sharp, true turn and the voice is real. It loses on
+   shape: the laugh sits mid-sentence in the quote, and the line ends on a
+   period instead of a punch — the winner saves Legal for the last word.
+
+3. "Sorry it's late — it's been done since Friday, but every time I went to send it, someone replied-all to ask if it was done yet."
+   Recursive office pain, completely sayable. But reply-all pile-ons are a
+   well-worn office complaint, and at ~130 characters it spends words the
+   winner doesn't need.
+
+4. "Sorry — the file was finished Thursday, but it spent the weekend in a folder only Dave can open, and Dave was on a silent retreat."
+   The most specific detail of the round (Dave, the silent retreat) and a
+   warm laugh. Warm is the problem: it reads charming rather than deadpan,
+   and the delay is Dave's fault, not a chain the speaker set in motion.
+
+5. "It's late because I sent the draft to the one person who could approve it, and he's been in 'focus mode' since March."
+   Closest in structure to the winner — one person, one worsening detail —
+   but "focus mode" is softer than "Legal": everyone knows exactly what
+   Legal does to a timeline, while focus mode needs a beat of goodwill.
+
+**Decision: keep the round-1 winner.** Two challengers (1 and 2) are real
+contenders, but both trade the winner's instant, escalating three-beat
+landing for a single pivot. The Legal line still reads fastest cold, and
+fastest is what this brief rewards first. `main.py` keeps the line; its
+docstring now documents the construction and the 104-character count.
